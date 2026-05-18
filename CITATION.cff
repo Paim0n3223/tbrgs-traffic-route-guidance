@@ -1,0 +1,29 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: Trafffic Flow Prediction System
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Minh Đức
+    family-names: 'Hoàng '
+    email: hoangminhduc0308@gmail.com
+    affiliation: Swinburne Vietnam
+  - given-names: Quang Dũng
+    family-names: Phạm Hồ
+    affiliation: Swinburne Vietnam
+    email: qdung2k3@gmail.com
+  - given-names: Mạnh Đức
+    family-names: Trần
+    affiliation: Swinburne Vietnam
+    email: trduc511@gmail.com
+  - given-names: Nam Khánh
+    family-names: Nguyễn
+    email: khanhn.edu2006@gmail.com
+repository-code: 'https://github.com/ducbadatcs/30k19-AS2'
+keywords:
+  - Traffic Flow
+  - AI

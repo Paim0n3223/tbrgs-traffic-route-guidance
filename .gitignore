@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+node_modules/
+.DS_Store
+
+# Large data files
+B/dataset/
+B/saved_models/df_clean.csv
+
+# Logs and outputs
+result.log
+output.txt
